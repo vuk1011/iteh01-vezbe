@@ -1,1 +1,2 @@
 Dobar dan, ne znam sta je Git
+Dodao sam drugu liniju u fajl1.txt
